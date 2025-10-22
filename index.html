@@ -3,24 +3,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/scss/style.css">
     <title>Cadastro</title>
 </head>
 <body>
     <section class="form-container">
         <h1>CADASTRO</h1>
-        <form action="#">
+        <form action="#" class="cadastro-form">
             <input type="text" placeholder="Nome" name="nome" required>
             <input type="email" placeholder="Email" name="email" required>
             <input type="password" placeholder="Senha" name="senha">
-            <div>
+            <div class="form-row">
                 <input type="date" placeholder="10/10/2000"  name="data-nasc">
-                <input type="tel" name="celular">
-                <label for="termos">
-                    <input type="checkbox" value="termos" required> Aceito os <a href="#">termos de uso</a>e <a href="#">políticas de privacidade</a>
+                <input type="tel" name="celular" placeholder="(99) 99999-9999">
+            </div>
+                <label class="checkbox-label" for="termos">
+                    <input type="checkbox" value="termos" required> Aceito os <a href="#">termos de uso</a> e <a href="#">políticas de privacidade</a>
                 </label>
                 <button type="submit">Cadastrar</button>
-            </div>
+            
         </form>
         <form action="">
     </section>
